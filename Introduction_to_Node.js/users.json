@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "Анна",
+    "email": "anna@example.com",
+    "createdAt": "2026-08-07T15:42:54.508Z"
+  },
+  {
+    "id": 2,
+    "name": "Анна",
+    "email": "anna@example.com",
+    "createdAt": "2026-08-07T15:43:28.297Z"
+  }
+]
